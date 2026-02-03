@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AKI - Plataforma de Salud Integral | BETA</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <!-- EmailJS para enviar correos -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/index.min.js"></script>
+</head>
+<body>
+    <div class="auth-container">
+        <div class="auth-gradient-bg"></div>
+        <div class="auth-wrapper">
+            <!-- Logo y Branding -->
+            <div class="auth-header">
+                <div class="auth-logo">
+                    <i class="fas fa-heartbeat"></i>
+                </div>
+                <h1>AKI</h1>
+                <p class="auth-subtitle">Plataforma de Salud Integral</p>
+                <p class="auth-version">VERSIÓN BETA</p>
+            </div>
+
+            <!-- Toggle Registro/Login -->
+            <div class="auth-toggle">
+                <button class="toggle-btn active" id="loginToggle">Iniciar Sesión</button>
+                <button class="toggle-btn" id="registerToggle">Crear Cuenta</button>
+            </div>
+
+            <!-- Formulario de Login -->
+            <form id="loginForm" class="auth-form active">
+                <div class="form-group">
+                    <label for="loginEmail">Email</label>
+                    <input type="email" id="loginEmail" placeholder="tu@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="loginPassword">Contraseña</label>
+                    <div class="password-group">
+                        <input type="password" id="loginPassword" placeholder="Tu contraseña" required>
+                        <button type="button" class="btn-toggle-password" id="loginTogglePassword">
+                            <i class="fas fa-eye"></i>
+                        </button>
+                    </div>
+                </div>
+                <button type="submit" class="btn-primary">Entrar</button>
+            </form>
+
+            <!-- Formulario de Registro -->
+            <form id="registerForm" class="auth-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="regName">Nombre Completo</label>
+                        <input type="text" id="regName" placeholder="Tu nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="regDNI">DNI/Cédula</label>
+                        <input type="text" id="regDNI" placeholder="Ej: 12345678" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="regEmail">Email</label>
+                        <input type="email" id="regEmail" placeholder="tu@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="regPhone">Teléfono</label>
+                        <input type="tel" id="regPhone" placeholder="+54 9 3765..." required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="regPassword">Contraseña</label>
+                    <div class="password-group">
+                        <input type="password" id="regPassword" placeholder="Mínimo 6 caracteres" required>
+                        <button type="button" class="btn-toggle-password" id="regTogglePassword">
+                            <i class="fas fa-eye"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="regAge">Edad (años)</label>
+                    <input type="number" id="regAge" placeholder="Ej: 65" min="0" max="120">
+                </div>
+
+                <label class="form-checkbox">
+                    <input type="checkbox" id="regTerms" required>
+                    Acepto los términos y condiciones
+                </label>
+
+                <button type="submit" class="btn-primary">Crear Cuenta</button>
+            </form>
+
+            <div class="auth-footer">
+                <p>© 2026 AKI - Plataforma de Salud Integral | Versión BETA</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
